@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,UnusedResources,InconsistentArrays,TypographyDashes">
+    <!-- DISABLED: HTTP 403 despite being a public feed accessible with Chrome -->
     <string-array name="rss_feeds">
         <item>https://beemob.fr/fr/rss/1</item>
         <item>https://beemob.fr/fr/rss/10</item>

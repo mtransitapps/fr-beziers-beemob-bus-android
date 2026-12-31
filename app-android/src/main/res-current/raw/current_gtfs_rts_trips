@@ -1,0 +1,50 @@
+100,0,'Dardé',1
+101,0,'K Adenauer',1
+201,0,'De Gaulle',2
+200,0,'Gare Routière - SNCF',2
+301,0,'CC Montimaran',3
+300,0,'Mercorent',3
+401,0,'Gare Routière - SNCF',4
+400,0,'Portes Boujan',4
+500,0,'Albert Camus',5
+501,0,'De Gaulle',5
+601,0,'Gare Routière - SNCF',6
+600,0,'Mercorent',6
+701,0,'De Gaulle',7
+700,0,'Mercorent',7
+800,0,'Bonaval Haut',8
+801,0,'De Gaulle',8
+900,0,'P Dardé',9
+1001,0,'Gare Routière - SNCF',10
+1000,0,'La Méridienne',10
+1101,0,'De Gaulle',11
+1100,0,'Pattes Rouges',11
+1200,0,'Autogare',12
+1201,0,'Gare Routière - SNCF',12
+1301,0,'Mazeran',13
+1300,0,'Pézenas',13
+1400,0,'Font Maurel',14
+1401,0,'Mazeran',14
+1500,0,'Frères Lumière',15
+1501,0,'Mercorent',15
+1601,0,'Mercorent',16
+1600,0,'Supermarché',16
+1700,0,'Pl Courneuve',17
+1701,0,'Verdun - SNCF',17
+2101,0,'Gare Routière - SNCF',21
+2100,0,'La Dullague',21
+2200,0,'De Gaulle',22
+2201,0,'P Dardé',22
+2300,0,'Ecole Nelson Mandela',23
+2301,0,'P Dardé',23
+2400,0,'Lycée Jean Moulin',24
+2401,0,'Pasteur',24
+2501,0,'Capiscol Est',25
+2500,0,'LEP Mermoz',25
+2601,0,'Alignan Pézenas',26
+2600,0,'De Gaulle',26
+1000000,0,'De Gaulle',10000
+2000000,0,'De Gaulle',20000
+3000000,0,'De Gaulle',30000
+4000000,0,'Verdun - Gare SNCF',40000
+5000000,0,'K Adenauer',50000

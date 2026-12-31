@@ -5,5 +5,7 @@
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [],
+    "use_stop_id_hash_code": true,
+    "use_stop_id_hash_code_comment": "Stop codes are like small short names",
     "stop_name_cleaners": []
 }
